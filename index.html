@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>입속에서 만들어지는 말</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>입속에서 만들어지는 말</h1><p id="say" aria-live="polite"></p></header>
+<main>
+  <figure><svg id="mouth" role="img"></svg><figcaption id="word"></figcaption></figure>
+  <div id="pick"><div id="cons" role="group" aria-label="자음 고르기"></div><div id="vow" class="row" role="group" aria-label="앞뒤 모음"></div><div class="view row" role="group" aria-label="어디를 볼까"></div><div id="run"><button type="button" id="pause"></button><input type="range" id="time" min="0" max="23" value="0" aria-label="때"></div></div>
+</main>
+<section id="game"><div><h2>소리 없이 맞혀 보십시오</h2><p id="ans" aria-live="polite"></p><div id="opt" class="row" role="group" aria-label="답 고르기"></div><p class="row"><button type="button" id="next" hidden>다음 문제</button><span id="tally"></span></p><div class="view row" role="group" aria-label="어디를 볼까"></div></div><svg id="quiz" role="img" aria-label="맞혀 볼 입속 옆모습"></svg></section>
+<section id="score"><div><h2>입술만 보면 셋 가운데 하나, 혀까지 보면 셋 가운데 둘</h2><div id="bars"></div><p>기계가 소리 없이 그림만 보고 자음 18개 가운데 하나를 고른 정답률입니다. 아무렇게나 고르면 5.6%입니다. 늘 배울 때 못 본 사람으로 시험했습니다.</p></div><div><h2>k와 g는 입술에 나타나지 않습니다</h2><p>입술만 보면 k의 43%, g의 39%를 h라고 답했습니다. 혀 뒤쪽이 막는 소리라 입술은 그냥 벌어져 있기 때문으로 보입니다. 혀까지 보여 주면 k는 62%, g는 54%를 맞힙니다.</p><p>p와 b처럼 목의 떨림이 다른 짝은 혀까지 보아도 자주 바뀝니다. 그래도 둘 가운데 하나만 고르게 하면 76%를 맞혀, 입 모양이 아주 같지는 않습니다.</p><p>적어도 이 자음들에서는 입술 바깥보다 입속이 더 많은 것을 알려 줍니다.</p></div></section>
+<section id="mix"><h2>무엇을 무엇으로 보았나</h2><div id="cm" class="row" role="group" aria-label="무엇을 보고 맞혔나"></div><div class="wrap" tabindex="0" role="region" aria-label="헷갈림 표"><table id="conf"></table></div><p id="worst"></p></section>
+<footer><h2>무엇을 어떻게 했나요</h2><ul><li>남가주대(USC)가 공개한 실시간 MRI 영상을 썼습니다. 영어를 하는 사람들이 자음 18개를 아, 오, 이 사이에 끼워 읽었고, 1초에 83장씩 찍은 입속 옆모습입니다.</li><li>영상에는 어느 순간이 어느 단어인지 적혀 있지 않습니다. 소리의 크기로 나눈 뒤, 단어 18개가 고르게 나뉜 영상 208개(58명)만 남겼습니다. 단어 하나하나를 귀로 확인하지는 않았습니다.</li><li>점수는 단어 3,536개로 셌습니다. 사람을 여섯 묶음으로 나누어 돌아가며 시험했고, 사람마다 29%에서 87%까지 크게 달랐습니다. 다시 뽑아 구한 95% 범위는 입속 전체 61~67%, 입술만 31~36%입니다.</li><li>새는 단서가 있는지도 보았습니다. 자음이 있는 가운데를 가리고 앞뒤 끝만 보여도 9.5%를 맞혔습니다. 읽는 차례가 늘 같고 이웃 단어가 조금 걸치기 때문입니다. p와 b를 둘 가운데서 고르는 76%도 끝만 볼 때 이미 62%라, 그만큼은 덜어 읽어야 합니다.</li><li>목록의 첫 단어는 앞이 조용해 티가 나므로 점수에서 뺐습니다.</li><li>‘입술’은 얼굴 앞쪽 네모 한 칸입니다. 턱과 앞니 둘레가 조금 섞입니다.</li><li>그림의 선은 자음마다 44~48명을 평균 낸 밝기에서 뽑은 윤곽입니다. 누구 한 사람의 입속이 아니며, 원래 MRI 영상은 이 페이지에 없습니다. 앞니는 MRI에 찍히지 않습니다.</li></ul>
+  <p>자료: Lim 외, <a href="https://doi.org/10.1038/s41597-021-00976-x">A multispeaker dataset of raw and reconstructed speech production real-time MRI video and 3D volumetric images</a>, Scientific Data (2021).</p></footer>
+<script src="lines.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
