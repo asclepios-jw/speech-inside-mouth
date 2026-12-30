@@ -3,7 +3,7 @@
 1. 입속 윤곽선 (lines.js)
    Yongwan Lim 외, A multispeaker dataset of raw and reconstructed speech production real-time MRI video and 3D volumetric images, Scientific Data (2021). https://doi.org/10.1038/s41597-021-00976-x
    논문은 CC BY 4.0이고, 영상 자료에는 이용 조건이 따로 적혀 있지 않다. 그래서 원본 그림과 소리는 담지 않았다.
-   담은 것은 자음과 모음마다 44~48명의 영상을 평균 낸 밝기에서 뽑은 윤곽선뿐이다.
+   담은 것은 자음과 모음마다 56~58명의 영상을 평균 낸 밝기에서 뽑은 윤곽선과, 같은 수의 소리 크기를 평균 낸 곡선(data.js)뿐이다.
 2. 화면 글꼴 (SIL Open Font License 1.1)
    fonts/Body-*.woff2: IBM Corp.의 한글 글꼴에서 쓰는 글자만 남기고 이름을 바꾼 것
    Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
